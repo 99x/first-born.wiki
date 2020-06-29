@@ -1,6 +1,6 @@
 ![](https://user-images.githubusercontent.com/24349997/55307073-f5018300-5473-11e9-8f34-7d41680783fe.png)
 
-## Welcome to Migration guideline
+## Welcome to the Migration guidelines
 
 Link to Ts-migration tasklist - [Ts-migration board](https://github.com/99xt/first-born/projects/1) 
 
