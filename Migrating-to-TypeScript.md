@@ -31,6 +31,8 @@ Replacing propTypes with types and interface for Props
 * Finalize the full product and running an integration testing.
 
 
+***
+
 
 ## How to contribute
 1. Get a folk of [99xt/first-born](https://github.com/99xt/first-born) to your account.
