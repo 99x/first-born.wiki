@@ -4,6 +4,9 @@
 
 Link to Ts-migration tasklist - [Ts-migration board](https://github.com/99xt/first-born/projects/1) 
 
+## Contributing
+Contributing - [Contributing](https://github.com/99xt/first-born/blob/master/CONTRIBUTING.md)
+
 ## following is the plan for the migration process
 
 ### Step 1
